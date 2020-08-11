@@ -5,6 +5,7 @@
         1: {
           id: 1,
           username: "lotushowls",
+          email: "lotus@woofmail.com",
           followedByIds: [2,3],
           followIds: [2],
           postIds: [1],
@@ -13,6 +14,7 @@
         2: {
           id: 2,
           username: "puddles",
+          email: "puddles@woofmail.com",
           followedByIds: [1],
           followIds: [],
           postIds: [2],
@@ -21,6 +23,7 @@
         3: {
           id: 3,
           username: "dixie_doge",
+          email: "dixie@woofmail.com",
           followedByIds: [],
           followIds: [1],
           postIds: [],
