@@ -1,4 +1,4 @@
-# MVP List (WIP)
+# MVP List
 
 Wumblr, a Tumblr clone, is a microblogging and social media site that allows users to share multimedia and other content to a short-form blog. Blogs are accessed via a dashboard interface, which shows a live feed of recent posts from blogs that users follow. Through the dashboard, users are able to comment, reblog, and like posts from other blogs that appear on their dashboard. The dashboard allows the user to upload text posts, images, videos, quotes, or links to their blog with a click of a button displayed at the top of the dashboard.
 
