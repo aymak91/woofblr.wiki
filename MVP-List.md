@@ -10,16 +10,18 @@ Wumblr, a Tumblr clone, is a microblogging and social media site that allows use
 * Users can't use features without logging in (viewing, creating, and liking blogs)
 
 **3. Posts form for various post types (08/17/2020, 2 days)**
-* Logged in users can create a text blog post
-* Logged in users can create a photo blog post
-* Logged in users can create a quote blog post
-* Logged in users can create a linked blog post
-* Logged in users can create an audio blog post
-* Logged in users can create a video blog post
-* Logged in users can edit existing blogs if they are the owner
+* Logged in users can create, edit, and delete a text blog post.
+* Logged in users can create, edit, and delete a photo blog post.
+* Logged in users can create, edit, and delete a quote blog post.
+* Logged in users can create, edit, and delete a linked blog post.
+* Logged in users can create, edit, and delete an audio blog post.
+* Logged in users can create, edit, and delete a video blog post.
+* Logged in users can only edit and delete their own posts.
 
 **6. Feed (08/19/2020, 1 day)**
 * Blogs are displayed on a dashboard based on who you follow
+* Each blog entry displays the poster's profile picture
+* Each blog post displays a ti
 
 **4. Likes (08/20/2020, 1 day)**
 * Logged in users can 'like' blogs.
