@@ -4,7 +4,7 @@ Welcome to the wumblr wiki!
 
 wumblr Live
 
-* MVP List
+* [MVP List](https://github.com/aymak91/wumblr/wiki/MVP-List)
 * Schema
 * Sample State
 * Frontend routes and components
