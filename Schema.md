@@ -43,7 +43,6 @@
 | column name | data type | details                                |
 |-------------|-----------|----------------------------------------|
 | id          | integer   | not null, primary key                  |
-| author_id   | integer   | not null, indexed, foreign key (users) |
 | user_id     | integer   | not null, indexed, foreign key (users) |
 | post_id     | integer   | not null, indexed, foreign key (posts) |
 | body        | text      |                                        |
