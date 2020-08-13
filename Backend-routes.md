@@ -38,7 +38,7 @@
 ### `follows`
 * `POST /api/users/:user_id/follows`
   * follow a user
-* `DELETE /api/users/:user_id/follows`
+* `DELETE /api/follows/:id`
   * unfollow a user
 
 ### `reblog`
