@@ -1,6 +1,6 @@
-## Users
+## `users`
 
-| column name     | data type     | details                   |
+| `column name`     | `data type`     | `details`                   |
 | --------------- |:-------------:| -------------------------:|
 | id              | integer       | not null, primary key     |
 | username        | string        | not null, indexed, unique |
@@ -10,8 +10,8 @@
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
 
-## Posts
-| column name | data type | details                                |
+## `posts`
+| `column name` | `data type` | `details`                                |
 |-------------|-----------|----------------------------------------|
 | id          | integer   | not null, primary key                  |
 | title       | string    |                                        |
@@ -21,8 +21,8 @@
 | created_at  | datetime  | not null                               |
 | updated_at  | datetime  | not null                               |
 
-## Follows
-| column name | data type | details                                |
+## `follows`
+| `column name` | `data type` | `details`                                |
 |-------------|-----------|----------------------------------------|
 | id          | integer   | not null, primary key                  |
 | followed_id | integer   | not null, indexed, foreign key (users) |
@@ -30,8 +30,8 @@
 | created_at  | datetime  | not null                               |
 | updated_at  | datetime  | not null                               |
 
-## Likes
-| column name | data type | details                                |
+## `likes`
+| `column name` | `data type` | `details`                                |
 |-------------|-----------|----------------------------------------|
 | id          | integer   | not null, primary key                  |
 | post_id     | integer   | not null, indexed, foreign key (posts) |
@@ -39,8 +39,8 @@
 | created_at  | datetime  | not null                               |
 | updated_at  | datetime  | not null                               |
 
-## Reblogs
-| column name | data type | details                                |
+## `reblogs`
+| `column name` | `data type` | `details`                                |
 |-------------|-----------|----------------------------------------|
 | id          | integer   | not null, primary key                  |
 | user_id     | integer   | not null, indexed, foreign key (users) |
