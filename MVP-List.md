@@ -9,7 +9,7 @@ Wumblr, a Tumblr clone, is a microblogging and social media site that allows use
 * Users can use a demo login to try the site
 * Users can't use features without logging in (viewing, creating, and liking blogs)
 
-**3. Posts form for various post types (08/17/2020, 2 days)**
+**3. Posts form for various post types (08/19/2020, 2 days)**
 * Logged in users can create, edit, and delete a text blog post.
 * Logged in users can create, edit, and delete a photo blog post.
 * Logged in users can create, edit, and delete a quote blog post.
@@ -18,7 +18,7 @@ Wumblr, a Tumblr clone, is a microblogging and social media site that allows use
 * Logged in users can create, edit, and delete a video blog post.
 * Logged in users can only edit and delete their own posts.
 
-**4. Feed (08/19/2020, 1 day)**
+**4. Feed (08/21/2020, 1 day)**
 * Blogs are displayed on a dashboard based on who you follow
 * Each blog entry displays the poster's profile picture
 * Each blog post displays a ti
@@ -27,13 +27,13 @@ Wumblr, a Tumblr clone, is a microblogging and social media site that allows use
 * Logged in users can 'like' and 'unlike' blogs.
 * The like "heart" is filled when liked and empty when unliked.
 
-**6. Follows (08/21/2020, 1 day)**
+**6. Follows (08/24/2020, 1 day)**
 * Users can follow and unfollow other blogs
 
-**7. Production README (08/24/2020, 0.5 day)**
+**7. Production README (08/25/2020, 0.5 day)**
 
-**8. Bonus: Reblog (08/24/2020, 1.5 days)**
+**8. Bonus: Reblog (08/26/2020, 1.5 days)**
 * Users can repost blogs from other users.
 
-**9. Bonus: User show page (blog) (08/25/2020, 2 days)**
+**9. Bonus: User show page (blog) (08/27/2020, 2 days)**
 * Users have their own blog page that shows only blogs posted by that user
