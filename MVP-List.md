@@ -14,6 +14,7 @@ Wumblr, a Tumblr clone, is a microblogging and social media site that allows use
 * Logged in users can create, edit, and delete a photo blog post.
 * Logged in users can create, edit, and delete a quote blog post.
 * Logged in users can create, edit, and delete a linked blog post.
+
 * Logged in users can create, edit, and delete an audio blog post.
 * Logged in users can create, edit, and delete a video blog post.
 * Logged in users can only edit and delete their own posts.
