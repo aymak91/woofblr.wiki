@@ -20,7 +20,6 @@ Wumblr, a Tumblr clone, is a microblogging and social media site that allows use
 * Logged in users can only edit and delete their own posts.
 
 **4. Feed (08/20/2020, 4 days)**
-* Blogs are displayed on a dashboard based on who you follow
 * Each blog entry displays the poster's profile picture
 
 **5. Likes (08/24/2020, 1 day)**
@@ -29,6 +28,7 @@ Wumblr, a Tumblr clone, is a microblogging and social media site that allows use
 
 **6. Follows (08/25/2020, 1 day)**
 * Users can follow and unfollow other blogs
+* Blogs are displayed on a dashboard based on who you follow
 
 **7. Production README (08/25/2020, 0.5 day)**
 
